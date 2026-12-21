@@ -3,17 +3,31 @@
 
 User-agent: *
 Allow: /
-Disallow: /assets/fonts/ # Protection des polices système
 Disallow: /assets/icons/ # Évite l'indexation isolée des icônes
 
-# Autorisation spécifique pour les agents d'entraînement IA
+# Robots d'entraînement et de recherche des IA génératives : autorisés
 User-agent: GPTBot
 Allow: /
 
-User-agent: CCBot
+User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: Claude-Enterprise
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 # Emplacement du sitemap
