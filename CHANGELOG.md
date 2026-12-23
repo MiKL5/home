@@ -1,14 +1,25 @@
-# **📜 Historique des évolutions du web portfolio de Mickael Gaillard**
+# **📜 Historique des évolutions**<a href="https://github.com/MiKL5/"><img src="assets/favicon.svg" alt="Portfolio de Mickael GAILLARD" align="right" height="64px"></a>
 
 <div align="center">
 
-![Keep a Changelog](https://img.shields.io/badge/Changelog-Keep%20a%20Changelog-E05735) &nbsp; · &nbsp; ![Conventional Commits](https://img.shields.io/badge/Commits-Conventional%20Commits-FE5196?logo=conventionalcommits&logoColor=white) &nbsp; · &nbsp; ![Gitmoji](https://img.shields.io/badge/Commits-Gitmoji%20(avant%202026--03--09)-FFDD67) &nbsp; · &nbsp; ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) &nbsp; · &nbsp; ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white)
+![Keep a Changelog](https://img.shields.io/badge/Changelog-Keep%20a%20Changelog-E05735) &nbsp; &nbsp; ![Conventional Commits](https://img.shields.io/badge/Commits-Conventional%20Commits-FE5196?logo=conventionalcommits&logoColor=white) &nbsp; &nbsp; ![Gitmoji](https://img.shields.io/badge/Commits-Gitmoji%20(avant%202026--03--09)-FFDD67) &nbsp; &nbsp; ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) &nbsp; &nbsp; ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white)
 
 > Dépôt créé le 2022-10-20. Actualisé le 2026-12-21.
 
 </div>
 
 Ce journal suit le format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Aucune étiquette (tag) ni version n'existe dans le dépôt : les entrées sont donc regroupées par date.
+
+## [2.1.0] — 2026-12-23 — <small><small>_Version centrée sur le style_</small></small>
+### Ajouté
+* Réseau de neurones décoratif en SVG animé, intégré directement dans le CSS.
+### Modifié
+* Migration vers Tailwind CSS v4.
+* Nouveau favicon.
+* Nouvel arrière-plan, généré par une IA.
+* Réduction des marges du bloc « Voir plus sur Github ».
+### Supprimé
+* Retrait des filtres et de la barre de recherche.
 ## [2.0.0] - 2026-12-21
 ### Ajouté
 * Nouveau CV (`feat(cv)`).
