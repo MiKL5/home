@@ -4,7 +4,7 @@
 
 ![Keep a Changelog](https://img.shields.io/badge/Changelog-Keep%20a%20Changelog-E05735) &nbsp; &nbsp; ![Conventional Commits](https://img.shields.io/badge/Commits-Conventional%20Commits-FE5196?logo=conventionalcommits&logoColor=white) &nbsp; &nbsp; ![Gitmoji](https://img.shields.io/badge/Commits-Gitmoji%20(avant%202026--03--09)-FFDD67) &nbsp; &nbsp; ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) &nbsp; &nbsp; ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white)
 
-> Dépôt créé le 2022-10-20. Actualisé le 2026-12-21.
+> Dépôt créé le 2022-10-20. Actualisé le 2026-12-23.
 
 </div>
 
