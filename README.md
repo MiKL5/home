@@ -1,9 +1,10 @@
-# **Portfolio**<a href="https://github.com/MiKL5/"><img src="assets/images/background.webp" alt="Portfolio de Mickael GAILLARD" align="right" height="64px"></a>
+# **Portfolio**<a href="https://github.com/MiKL5/"><img src="assets/favicon.svg" alt="Portfolio de Mickael GAILLARD" align="right" height="64px"></a>
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) &nbsp; &nbsp; ![CSS3](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white) &nbsp; &nbsp; ![JavaScript](https://img.shields.io/badge/JavaScript-Vanille-F7DF1E?logo=javascript&logoColor=black) &nbsp; &nbsp; ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-CLI-06B6D4?logo=tailwindcss&logoColor=white) &nbsp; &nbsp; ![WebStorm](https://img.shields.io/badge/WebStorm-000000?logo=webstorm&logoColor=white)  
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) &nbsp; &nbsp; ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white) &nbsp; &nbsp; ![Schema.org](https://img.shields.io/badge/Schema.org-JSON--LD-0A66C2) &nbsp; &nbsp; ![Lighthouse](https://img.shields.io/badge/Lighthouse-100%20%7C%2097%20%7C%2096%20%7C%20100-F44B21?logo=lighthouse&logoColor=white) &nbsp; &nbsp; ![Version](https://img.shields.io/badge/version-2.0.0-blue)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) &nbsp; &nbsp; ![CSS3](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white) &nbsp; &nbsp; ![JavaScript](https://img.shields.io/badge/JavaScript-Vanille-F7DF1E?logo=javascript&logoColor=black) &nbsp; &nbsp; ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-CLI-06B6D4?logo=tailwindcss&logoColor=white) &nbsp; &nbsp; ![WebStorm](https://img.shields.io/badge/WebStorm-000000?logo=webstorm&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) &nbsp; &nbsp; ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white) &nbsp; &nbsp; ![Schema.org](https://img.shields.io/badge/Schema.org-JSON--LD-0A66C2) &nbsp; &nbsp; ![Lighthouse](https://img.shields.io/badge/Lighthouse-100%20%7C%2097%20%7C%2096%20%7C%20100-F44B21?logo=lighthouse&logoColor=white) &nbsp; &nbsp; ![Version](https://img.shields.io/badge/version-2.1.0-blue)
 
 </div>
 
@@ -12,7 +13,7 @@ Le dock est fixé en bas de tous les écrans. Il comporte 5 rubriques et un menu
 * 🏠 Accueil ;
 * 👤 Qui suis-je ? (parcours, formations, CV en PDF) ;
 * 🧰 Compétences ;
-* 💼 Réalisations (recherche et filtres) ;
+* 💼 Réalisations ;
 * 📬 Contact ;
 * 3 options sont accessibles par le menu <b><kbd>≡</kbd></b> :
     * 🌗 Un switch pour basculer du clair au sombre (la préférence du système est respectée par défaut).
@@ -22,7 +23,7 @@ Le dock est fixé en bas de tous les écrans. Il comporte 5 rubriques et un menu
 * **HTML** pour la structure sémantique.
 * **CSS** (minifié) pour une performance d'affichage.
 * **Tailwind CSS** (mode CLI) pour un design atomique, sans runtime JavaScript (Sobriété numérique).
-* **JavaScript** pour l'interactivité (filtres, recherche, dark mode, navigation) sans dépendances lourdes.
+* **JavaScript** pour l'interactivité (dark mode, navigation) sans dépendances lourdes.
 * **Git** & **GitHub Pages** pour la gestion de version et le déploiement.
 * **Web Storm** éditeur.
 * **Images optimisées** (WebP, SVG).
