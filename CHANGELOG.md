@@ -10,7 +10,11 @@
 
 Ce journal suit le format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Aucune étiquette (tag) ni version n'existe dans le dépôt : les entrées sont donc regroupées par date.
 
-## [2.1.0] — 2026-12-23 — <small><small>_Version centrée sur le style_</small></small>
+## [2.1.1] — 2026-12-23 — <small><small>_Améliorations mineures_</small></small>
+### Modifier
+* Légère amélioration de l'accessibilité.
+* Amélioration de la taille de l'arrière-plan sur les grands écrans.
+## [2.1.0] — 2026-12-23 — <small><small>_Améliorations stylistiques_</small></small>
 ### Ajouté
 * Réseau de neurones décoratif en SVG animé, intégré directement dans le CSS.
 ### Modifié
