@@ -1,8 +1,8 @@
-# **♿ Déclaration d'accessibilité du web portfolio de Mickael Gaillard**
+# **♿ Déclaration d'accessibilité**<a href="https://github.com/MiKL5/"><img src="assets/favicon.svg" alt="Portfolio de Mickael GAILLARD" align="right" height="64px"></a>
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) &nbsp; · &nbsp; ![WCAG](https://img.shields.io/badge/WCAG-AA-005A9C) &nbsp; · &nbsp; ![Lighthouse](https://img.shields.io/badge/Lighthouse%20A11y-97-F44B21?logo=lighthouse&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) &nbsp; &nbsp; ![WCAG](https://img.shields.io/badge/WCAG-AA-005A9C) &nbsp; &nbsp; ![Lighthouse](https://img.shields.io/badge/Lighthouse%20A11y-96-F44B21?logo=lighthouse&logoColor=white)
 
 </div>
 
@@ -12,7 +12,7 @@ Ce portfolio vise le niveau **AA** des WCAG. Il s'agit d'un objectif.
 ## ✅ Ce qui a été vérifié
 Vérification | Résultat
 ---|---
-Lighthouse 13.8.0 (2026-12-21), accessibilité | 97 / 100 (mobile et desktop)
+Lighthouse 13.8.0 (2026-12-21), accessibilité | 96 / 100 (mobile et desktop)
 Lighthouse, SEO | 100 / 100
 Contrôles manuels listés par Lighthouse (10) | Non réalisés
 Lecteurs d'écran, navigation clavier complète | Non testés de façon systématique
